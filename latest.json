@@ -1,0 +1,5 @@
+{
+  "version": "1.2",
+  "apk": "ExpenseTracker-1.2.apk",
+  "notes": "• Checks for updates and installs them from inside the app\n• Profile tab: photo, name, Auto/Light/Dark theme\n• Emoji + category picked automatically as you type a merchant\n• \"Paid with?\" step for bank accounts and cards\n• Export any month to Excel (.xlsx)"
+}
