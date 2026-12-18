@@ -1,6 +1,7 @@
-# Expense Tracker (Kharcha) — releases
+# Expense Tracker — releases
 
-Download the latest Android app: [ExpenseTracker-1.2.apk](ExpenseTracker-1.2.apk)
+Current published version: **1.2**.
 
-The app reads `latest.json` to find new versions. To ship an update: add the new APK
-(same signing key, higher versionCode) and point `latest.json` at it.
+Download the latest signed Android app: [ExpenseTracker-1.2.apk](ExpenseTracker-1.2.apk)
+
+The app reads `latest.json` to discover new versions. To ship an update, add the verified APK (the same signing key and a higher versionCode), then point `latest.json` at that APK. Do not update the manifest before the signed APK is available.
