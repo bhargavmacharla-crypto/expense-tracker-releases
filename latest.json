@@ -1,5 +1,5 @@
 {
-  "version": "1.3",
-  "apk": "ExpenseTracker-1.3.apk",
-  "notes": "• Expense Tracker branding throughout\n• Edit the amount, date, time and note of an existing expense\n• Notes in Excel exports"
+  "version": "1.4",
+  "apk": "ExpenseTracker-1.4.apk",
+  "notes": "• Connect Google Drive for optional automatic expense backups\n• Restore expenses, categories, merchants and payment accounts\n• Save and restore manual backup files\n• Install without uninstalling; verify backup status in Profile"
 }
